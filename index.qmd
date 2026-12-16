@@ -20,7 +20,7 @@ As part of [Project B03 of the Collaborative Research Centre 1287](https://www.s
 ## Research
 ### Journal papers
 
-**Hennert, J.**, Paape, D., Yadav, H., & Vasishth, S. (2025). *Can lossy-context surprisal capture both locality and anti-locality effects? A model evaluation using Russian, Hindi, and Persian data.* Cognitive Science [[DOI](https://doi.org/10.1111/cogs.70297)]
+**Hennert, J.**, Paape, D., Yadav, H., & Vasishth, S. (2026). *Can lossy-context surprisal capture both locality and anti-locality effects? A model evaluation using Russian, Hindi, and Persian data.* Cognitive Science [[DOI](https://doi.org/10.1111/cogs.70297)]
 
 ### Talks
 
